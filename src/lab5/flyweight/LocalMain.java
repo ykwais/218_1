@@ -44,6 +44,5 @@ public class LocalMain {
     ex.mapCoffeeCache.remove("latte");
 
     System.out.println(ex.mapCoffeeCache.get("latte"));
-
   }
 }
